@@ -1,7 +1,14 @@
 {
   "compilerOptions": {
+    "baseUrl": "./src",
     "paths": {
-      "@/*": ["./src/*"]
+      "@/*": ["./*"],
+      "@/app/*": ["./app/*"],
+      "@/core/*": ["./core/*"],
+      "@/utils/*": ["./core/utils/*"],
+      "@/components/*": ["./components/*"],
+      "@/atoms/*": ["./components/atoms/*"],
+      "@/templates/*": ["./components/templates/*"],
     }
   }
 }

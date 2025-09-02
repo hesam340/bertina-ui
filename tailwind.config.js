@@ -7,9 +7,18 @@ module.exports = {
   ],
   theme: {
     extend: {
+      fontFamily: {
+        yekan: [`var(--font-yekan)`],
+      },
       colors: {
-        background: "var(--background)",
-        foreground: "var(--foreground)",
+        primary: "#505faa",
+        secondary: "#444d89",
+        dark: "#7f7f7f",
+      },
+      screens: {
+        sm: "600px",
+        md: "998px",
+        lg: "1350px",
       },
     },
   },

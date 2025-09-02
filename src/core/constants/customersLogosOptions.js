@@ -1,0 +1,25 @@
+export const customersLogosOptions = {
+  odd: [
+    { id: 1, href: "/images/customers-01.webp" },
+    { id: 2, href: "/images/customers-02.webp" },
+    { id: 3, href: "/images/customers-03.webp" },
+    { id: 4, href: "/images/customers-04.webp" },
+    { id: 5, href: "/images/customers-05.webp" },
+    { id: 6, href: "/images/customers-06.webp" },
+    { id: 7, href: "/images/customers-07.webp" },
+    { id: 8, href: "/images/customers-08.webp" },
+    { id: 9, href: "/images/customers-09.webp" },
+  ],
+  even: [
+    { id: 1, href: "/images/customers-01.webp" },
+    { id: 2, href: "/images/customers-02.webp" },
+    { id: 3, href: "/images/customers-03.webp" },
+    { id: 4, href: "/images/customers-04.webp" },
+    { id: 5, href: "/images/customers-05.webp" },
+    { id: 6, href: "/images/customers-06.webp" },
+    { id: 7, href: "/images/customers-07.webp" },
+    { id: 8, href: "/images/customers-08.webp" },
+    { id: 9, href: "/images/customers-09.webp" },
+    { id: 10, href: "/images/customers-05.webp" },
+  ],
+};
